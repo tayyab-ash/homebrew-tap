@@ -1,6 +1,6 @@
 cask "swapfold" do
-  version "1.0.1"
-  sha256 "bab107bf38fbd7a0fe1a9c2ea5ed30fd377fd734bc3f9a1ab0e705699beb01e9"
+  version "1.0.2"
+  sha256 "68982ae30355f2113e9045e93e9c4f7be6535898c2644712591076995be92aab"
 
   url "https://swapfold.tayyabx.com/SwapFold-#{version}.pkg"
   name "SwapFold"

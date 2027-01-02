@@ -20,7 +20,7 @@ To remove it, without or with its settings:
 
 ## Walnut
 
-[Walnut](https://github.com/tayyab-ash/walnut) opens and creates archives such as ZIP, 7z and RAR.
+[Walnut](https://walnutmac.tayyabx.com) opens and creates archives such as ZIP, 7z and RAR.
 It needs macOS 13 or later and isn't notarized by Apple.
 
     brew install --cask tayyab-ash/tap/walnut

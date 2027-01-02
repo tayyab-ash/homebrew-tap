@@ -5,7 +5,7 @@ cask "walnut" do
   url "https://github.com/tayyab-ash/walnut/releases/download/v#{version}/Walnut-#{version}.pkg"
   name "Walnut"
   desc "Opens and creates archives such as ZIP, 7z and RAR"
-  homepage "https://github.com/tayyab-ash/walnut"
+  homepage "https://walnutmac.tayyabx.com/"
 
   livecheck do
     url :url

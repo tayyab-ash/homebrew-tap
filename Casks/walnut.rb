@@ -1,6 +1,6 @@
 cask "walnut" do
   version "1.0"
-  sha256 "9b9557273c0c58c7cca5d3400af3630e6b1678d9f499846ff843971970902c30"
+  sha256 "54d6597d0327f70b0625216c1426c1669555fbf2f6fdbcfa2d691cb3e7235d4f"
 
   url "https://github.com/tayyab-ash/walnut/releases/download/v#{version}/Walnut-#{version}.pkg"
   name "Walnut"
